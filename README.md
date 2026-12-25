@@ -24,4 +24,3 @@ I build practical AI projects that bring computer vision and real-time interacti
 
 - [Portfolio](https://adnaan-portfolio-verse.vercel.app/)
 - [Kaggle](https://www.kaggle.com/umeradnaan)
-- [LinkedIn](https://www.linkedin.com/in/umaradnaan123/)
