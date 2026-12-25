@@ -6,7 +6,7 @@ I build practical AI projects that bring computer vision and real-time interacti
 
 ## About
 
-- B.S. in Computer Science, Vel Tech, Chennai (2025)
+- B.tech in Computer Science, Vel Tech, Chennai (2025)
 - Based in Chennai, India
 - Portfolio: [adnaan-portfolio-verse.vercel.app](https://adnaan-portfolio-verse.vercel.app/)
 
